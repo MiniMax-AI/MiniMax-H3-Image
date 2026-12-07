@@ -1,2 +1,3 @@
 {"game": 0, "left": {"id": "X0", "label": "alpha", "images": ["img_alpha.png"]}, "right": {"id": "Y0", "label": "beta", "images": ["img_beta.png"]}, "orders": ["XY", "YX"]}
 {"game": 1, "left": {"id": "X1", "label": "gamma", "images": ["img_gamma.png"]}, "right": {"id": "Y1", "label": "beta", "images": ["img_beta.png"]}, "orders": ["XY", "YX"]}
+{"game": 2, "left": {"id": "X2", "label": "alpha", "images": ["img_alpha.png"]}, "right": {"id": "Y2", "label": "gamma", "images": ["img_gamma.png"]}, "orders": ["XY", "YX"]}
