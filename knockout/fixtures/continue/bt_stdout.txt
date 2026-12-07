@@ -1,0 +1,6 @@
+rank label                   theta      se   95% CI
+1    alpha                   3.524   1.012   [1.54, 5.51]
+2    beta                    3.220   1.012   [1.24, 5.20]
+3    gamma                  -6.745  55.325   [-115.18, 101.69]
+top gap: 0.304 (z=0.21, SE 1.4304)
+decision: CONTINUE  (next: judge alpha vs beta)

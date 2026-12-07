@@ -1,0 +1,22 @@
+{
+  "candidates": [
+    {
+      "label": "alpha",
+      "images": [
+        "img_alpha.png"
+      ]
+    },
+    {
+      "label": "beta",
+      "images": [
+        "img_beta.png"
+      ]
+    },
+    {
+      "label": "gamma",
+      "images": [
+        "img_gamma.png"
+      ]
+    }
+  ]
+}

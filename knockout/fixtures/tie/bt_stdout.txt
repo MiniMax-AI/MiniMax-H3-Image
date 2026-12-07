@@ -1,0 +1,6 @@
+rank label                   theta      se   95% CI
+1    gamma                   7.698   0.082   [7.54, 7.86]
+2    beta                    7.454   0.082   [7.29, 7.62]
+3    alpha                 -15.1522478.097   [-4872.22, 4841.92]
+top gap: 0.243 (z=2.09, SE 0.1163)
+decision: TIE gamma ~ beta

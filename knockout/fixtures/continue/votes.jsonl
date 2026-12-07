@@ -1,0 +1,6 @@
+{"game": 0, "a": "X0", "b": "Y0", "winner": "X0", "confirmed": true}
+{"game": 1, "a": "X1", "b": "Y1", "winner": "Y1", "confirmed": true}
+{"game": 2, "a": "X2", "b": "Y2", "winner": "Y2", "confirmed": true}
+{"game": 3, "a": "X0", "b": "Y0", "winner": "Y0", "confirmed": true}
+{"game": 4, "a": "X1", "b": "Y1", "winner": "Y1", "confirmed": true}
+{"game": 5, "a": "X2", "b": "Y2", "winner": "X2", "confirmed": true}
