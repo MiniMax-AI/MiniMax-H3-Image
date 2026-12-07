@@ -1,0 +1,50 @@
+{
+  "theta": {
+    "alpha": 11.6579,
+    "beta": 10.9696,
+    "gamma": -22.6274
+  },
+  "se": {
+    "alpha": 0.1935,
+    "beta": 0.1935,
+    "gamma": 1000000.0
+  },
+  "games": {
+    "alpha": 120,
+    "beta": 120,
+    "gamma": 120
+  },
+  "ranking": [
+    {
+      "rank": 1,
+      "label": "alpha",
+      "ci": [
+        11.279,
+        12.037
+      ]
+    },
+    {
+      "rank": 2,
+      "label": "beta",
+      "ci": [
+        10.59,
+        11.349
+      ]
+    },
+    {
+      "rank": 3,
+      "label": "gamma",
+      "ci": [
+        -1960022.627,
+        1959977.373
+      ]
+    }
+  ],
+  "top_gap": {
+    "gap": 0.6883,
+    "se_gap": 0.2736,
+    "z": 2.52
+  },
+  "decision": "WIN alpha",
+  "next_pair": null
+}
